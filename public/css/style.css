@@ -1,0 +1,126 @@
+body {
+    background: #0f0f0f;
+    color: #eaeaea;
+}
+
+.chat-layout {
+    display: flex;
+    gap: 20px;
+}
+
+.chat-box {
+    flex: 1;
+    height: calc(100vh - 150px);
+    background: #1a1a1a;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.messages-box,
+.pm-box {
+    flex: 1;
+    overflow-y: auto;
+    background: #121212;
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+
+.message {
+    background: #2a2a2a;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+    .message.me {
+        background: #005eff;
+        color: #fff;
+        margin-left: auto;
+    }
+
+input[type="text"],
+.form-control,
+select {
+    background: #2a2a2a;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+}
+
+button {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+#joinBtn {
+    background: green;
+    color: white;
+}
+
+#leaveBtn {
+    background: red;
+    color: white;
+}
+
+#sendBtn,
+#pmSend {
+    background: gold;
+    color: black;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+#sendBtn:hover,
+#pmSend:hover {
+    background: white;
+}
+
+#pmSend {
+    background: #ffc107;
+    color: black;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+#joinBtn, #leaveBtn, #sendBtn, #pmSend, #logoutBtn {
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+input, select {
+    font-size: 1.2rem;
+    padding: 12px;
+}
+
+body.container.py-5 {
+    text-align: center; 
+}
+
+    body.container.py-5 #loginForm {
+        max-width: 400px;
+        margin: 0 auto; 
+    }
+
+    body.container.py-5 .form-label {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+
+    body.container.py-5 .form-control {
+        text-align: center; 
+    }
+
+    body.container.py-5 .btn-primary {
+        display: block;
+        margin: 20px auto 0 auto; 
+    }

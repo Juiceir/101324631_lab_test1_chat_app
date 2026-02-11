@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\config",
+    "\\models",
+    "\\public",
+    "\\public\\css",
+    "\\public\\js",
+    "\\views"
+  ],
+  "SelectedNode": "\\config\\database.js",
+  "PreviewInSolutionExplorer": false
+}
